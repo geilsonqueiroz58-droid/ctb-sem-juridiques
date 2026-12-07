@@ -56,6 +56,17 @@ h2.t{font-size:32px;font-weight:900;color:var(--preto);margin-bottom:14px;text-a
 .quatro{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
 .card{border:1px solid #e3e7ee;border-radius:14px;padding:18px;background:#fff}
 .card .ic{font-size:28px}
+.anat{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;margin-top:26px}
+.anat img{border-radius:16px;box-shadow:0 18px 44px rgba(0,0,0,.14)}
+.anat .k{font:800 13px Montserrat;letter-spacing:.8px;color:#a07800;margin:0 0 8px}
+.anat ol{margin:0;padding:0;list-style:none;counter-reset:n}
+.anat ol li{counter-increment:n;position:relative;padding:10px 0 10px 46px;border-bottom:1px dashed #e3e7ee;color:var(--cinza)}
+.anat ol li b{color:var(--preto)}
+.anat ol li:before{content:counter(n);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--preto);color:var(--amar);font:900 15px/30px Montserrat;text-align:center}
+.mk{width:100%;max-width:620px;margin:22px auto 0}
+.pra div b.i{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;background:var(--amar);color:var(--preto);font:900 13px Montserrat;margin-right:8px;vertical-align:middle}
+.plano img.kp{border-radius:12px;margin:-8px -8px 14px;width:calc(100% + 16px);max-width:none}
+.final img{max-width:520px;margin:0 auto 18px;width:100%}
 .card h3{font-size:17px;margin:8px 0 6px;color:var(--preto)}
 .card p{margin:0;font-size:15px;color:var(--cinza)}
 .dor{background:var(--papel)}
@@ -110,7 +121,9 @@ footer{font-size:13px;color:#8a94a6;text-align:center;padding:26px 20px 90px}
   .quatro{grid-template-columns:1fr 1fr}
   .hero h1{font-size:33px;margin-top:10px}
   .hero{padding-top:18px}
-  .hero .g img{order:-1;width:62%;margin:0 auto -10px}
+  .hero .g img.kit{order:-1;width:100%;margin:-6px auto -8px}
+  .anat{grid-template-columns:1fr}
+  .anat ol li{font-size:15.5px}
   .item{grid-template-columns:96px 1fr;gap:12px}
   .item h3{font-size:17px}
   .gar{text-align:center}.gar .s{margin:0 auto}
@@ -135,7 +148,7 @@ footer{font-size:13px;color:#8a94a6;text-align:center;padding:26px 20px 90px}
       <a class="btn" href="#planos">QUERO O CTB SEM JURIDIQUÊS</a>
       <div class="selos"><span>Acesso imediato</span><span>Pagamento único</span><span>Garantia de 7 dias</span></div>
     </div>
-    <img src="img/01_ctb-sem-juridiques.jpg" alt="Capa do PDF CTB Sem Juridiquês, 363 artigos explicados" width="900" height="900">
+    <img class="kit" src="img/hero-kit.jpg" alt="Kit CTB Sem Juridiquês: PDF principal, 4 bônus e a leitura no celular" width="1200" height="1000">
   </div>
 </header>
 <div class="zebra"></div>
@@ -144,11 +157,18 @@ footer{font-size:13px;color:#8a94a6;text-align:center;padding:26px 20px 90px}
   <div class="c">
     <h2 class="t">Um material para consultar, não para decorar</h2>
     <p class="lead">Você abre no assunto, lê em 1 minuto e sai sabendo o que a regra manda, quanto custa descumprir e como isso aparece na rua.</p>
-    <div class="quatro">
-      <div class="card"><div class="ic">💬</div><h3>Linguagem direta</h3><p>Sem juridiquês. Termo técnico vem explicado entre parênteses.</p></div>
-      <div class="card"><div class="ic">💸</div><h3>Multa e pontos prontos</h3><p>Natureza, valor (já multiplicado quando a lei manda) e pontos na CNH.</p></div>
-      <div class="card"><div class="ic">🚗</div><h3>Exemplo do dia a dia</h3><p>Uma situação real para cada regra, para a explicação fixar.</p></div>
-      <div class="card"><div class="ic">🎯</div><h3>Pegadinhas de prova</h3><p>As confusões que mais derrubam, marcadas artigo por artigo.</p></div>
+    <div class="anat">
+      <img src="img/anatomia.jpg" alt="Artigo 218 do CTB como aparece no material: explicação simples, multa e pontos, exemplo e pegadinha" width="1080" height="1135" loading="lazy">
+      <div>
+        <p class="k">ASSIM É CADA ARTIGO DO MATERIAL</p>
+        <ol>
+          <li><b>O assunto em uma linha.</b> Você acha a regra pelo nome, não pelo número.</li>
+          <li><b>Em português simples.</b> Sem juridiquês. Termo técnico vem explicado.</li>
+          <li><b>Multa e pontos prontos.</b> Gravidade, valor já multiplicado quando a lei manda e pontos na CNH.</li>
+          <li><b>Exemplo do dia a dia.</b> Uma situação real para a regra fixar.</li>
+          <li><b>Pegadinha de prova.</b> A confusão que costuma aparecer em questão, marcada no artigo.</li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
@@ -166,11 +186,12 @@ footer{font-size:13px;color:#8a94a6;text-align:center;padding:26px 20px 90px}
 <section>
   <div class="c">
     <h2 class="t">Para quem é</h2>
+    <img class="mk" src="img/celular-impresso.jpg" alt="O material aberto no celular e impresso em folha" width="1080" height="860" loading="lazy">
     <div class="pra">
-      <div>🪪 Quem vai fazer a prova teórica da CNH<span>Legislação é a matéria que mais reprova. Aqui ela está organizada por assunto.</span></div>
-      <div>🎯 Quem estuda para concurso<span>Agente de trânsito, guarda municipal, PRF, DETRAN e outras provas que cobram o CTB.</span></div>
-      <div>🚗 Quem dirige todo dia<span>Para saber quanto custa cada infração, quantos pontos ela dá e quando a CNH é suspensa.</span></div>
-      <div>📄 Quem recebeu uma notificação<span>Para entender as etapas, os prazos e o que conferir antes de pagar ou recorrer.</span></div>
+      <div><b class="i">CNH</b>Quem vai fazer a prova teórica da CNH<span>Legislação de trânsito é matéria da prova teórica. Aqui ela está organizada por assunto.</span></div>
+      <div><b class="i">✓</b>Quem estuda para concurso<span>Agente de trânsito, guarda municipal, PRF, DETRAN e outras provas que cobram o CTB.</span></div>
+      <div><b class="i">R$</b>Quem dirige todo dia<span>Para saber quanto custa cada infração, quantos pontos ela dá e quando a CNH é suspensa.</span></div>
+      <div><b class="i">!</b>Quem recebeu uma notificação<span>Para entender as etapas, os prazos e o que conferir antes de pagar ou recorrer.</span></div>
     </div>
   </div>
 </section>
@@ -198,7 +219,7 @@ footer{font-size:13px;color:#8a94a6;text-align:center;padding:26px 20px 90px}
       <div class="item"><img src="img/02_bonus-tabela-de-multas-e-pontos.jpg" alt="Capa Tabela de Multas e Pontos" width="900" height="900" loading="lazy"><div><span class="tag">BÔNUS 1 • PLANO COMPLETO</span><h3>Tabela de Multas e Pontos</h3><p>As 233 infrações do CTB separadas por assunto, com natureza, valor, pontos e o que acontece com o veículo e a CNH.</p></div></div>
       <div class="item"><img src="img/03_bonus-recebi-uma-multa-e-agora.jpg" alt="Capa Recebi uma multa, e agora?" width="900" height="900" loading="lazy"><div><span class="tag">BÔNUS 2 • PLANO COMPLETO</span><h3>Recebi uma multa, e agora?</h3><p>O caminho da multa do começo ao fim: o que conferir na notificação, defesa prévia, JARI, CETRAN, prazos, desconto e advertência.</p></div></div>
       <div class="item"><img src="img/04_bonus-lei-seca-e-crimes-de-transito.jpg" alt="Capa Lei Seca e Crimes de Trânsito" width="900" height="900" loading="lazy"><div><span class="tag">BÔNUS 3 • PLANO COMPLETO</span><h3>Lei Seca e Crimes de Trânsito</h3><p>Bafômetro, recusa, infração × crime, racha, fuga do local e homicídio no trânsito, com as penas explicadas.</p></div></div>
-      <div class="item"><img src="img/05_bonus-pegadinhas-de-prova-do-ctb.jpg" alt="Capa Pegadinhas de Prova do CTB" width="900" height="900" loading="lazy"><div><span class="tag">BÔNUS 4 • PLANO COMPLETO</span><h3>Pegadinhas de Prova do CTB</h3><p>261 pegadinhas comentadas e os quadros comparativos que mais caem: parada × estacionamento, suspensão × cassação, velocidades por tipo de via.</p></div></div>
+      <div class="item"><img src="img/05_bonus-pegadinhas-de-prova-do-ctb.jpg" alt="Capa Pegadinhas de Prova do CTB" width="900" height="900" loading="lazy"><div><span class="tag">BÔNUS 4 • PLANO COMPLETO</span><h3>Pegadinhas de Prova do CTB</h3><p>261 pegadinhas comentadas e quadros comparativos das trocas clássicas: parada × estacionamento, suspensão × cassação, velocidades por tipo de via.</p></div></div>
     </div>
   </div>
 </section>
@@ -208,6 +229,7 @@ footer{font-size:13px;color:#8a94a6;text-align:center;padding:26px 20px 90px}
     <h2 class="t">Escolha o seu plano</h2>
     <div class="planos">
       <div class="plano">
+        <img class="kp" src="img/kit-essencial.jpg" alt="PDF CTB Sem Juridiquês" width="1000" height="640" loading="lazy">
         <h3>Essencial</h3>
         <ul>
           <li>Os 363 artigos explicados em português simples</li>
@@ -222,6 +244,7 @@ footer{font-size:13px;color:#8a94a6;text-align:center;padding:26px 20px 90px}
         <a class="btn full" style="background:#2b313b;box-shadow:0 8px 0 #171a20" data-plano="essencial" href="#">QUERO O ESSENCIAL</a>
       </div>
       <div class="plano top">
+        <img class="kp" src="img/kit-completo.jpg" alt="Os 5 PDFs do plano Completo" width="1000" height="640" loading="lazy">
         <h3>Completo</h3>
         <ul>
           <li>Tudo do Essencial</li>
@@ -265,6 +288,7 @@ footer{font-size:13px;color:#8a94a6;text-align:center;padding:26px 20px 90px}
 
 <section class="final">
   <div class="c">
+    <img src="img/hero-kit.jpg" alt="Kit CTB Sem Juridiquês" width="1200" height="1000" loading="lazy">
     <h2>Entenda o Código de Trânsito hoje, no seu ritmo.</h2>
     <p style="color:#cfd5de;margin:0 0 22px">363 artigos explicados, acesso imediato e 7 dias de garantia.</p>
     <a class="btn" href="#planos">VER OS PLANOS</a>
